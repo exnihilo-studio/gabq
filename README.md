@@ -1,2 +1,1 @@
-# gabq
-Repository for gabq data product
+README file for the token rotation branch.
