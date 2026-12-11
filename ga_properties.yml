@@ -2,3 +2,6 @@ ga_properties:
 - name: poetai
   environment: dev
   property_id: '383880885'
+- name: codle
+  environment: dev
+  property_id: '312589705'
