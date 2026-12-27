@@ -6,4 +6,4 @@ description: This data product is dedicated to exporting Google Analytics data t
 github_maintainer_team_slug: exnihilo-team
 github_repo_visibility: public
 team_google_group: data_team@adamdataservices.com
-create_views: false
+create_views: true
