@@ -13,7 +13,7 @@ permissions:
   pull-requests: read
 
 env:
-  GENESIS_ACTION_VERSION: v0.17.0
+  GENESIS_ACTION_VERSION: v0.18.1
   GENESIS_VERSION: v0.27.0-feat-table-partitioning.2
 
 jobs:
