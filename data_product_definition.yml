@@ -7,3 +7,6 @@ github_maintainer_team_slug: exnihilo-team
 github_repo_visibility: public
 team_google_group: data_team@adamdataservices.com
 create_views: true
+
+github_maintainers_can_bypass_pr: true
+
